@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MyList</string>
+    <string name="texto">Bienvenido a las Listas</string>
+    <string name="btnListView">Ir a List View</string>
+    <string name="btnRecyclerView">Ir a Recycler View</string>
+    <string name="textTitle">Lista de Animales</string>
+    <string name="btnIr">Ir a Siguiente</string>
+    <string name="textTitulo">Lista de Animales con recycler</string>
+    <string name="btnVolver">Volver</string>
+    <string name="todo">TODO</string>
+    <string name="btnListlibro">Ir a lista de Libros</string>
+    <string name="btnRecyclerLibro">Ir a Libros</string>
+    <string name="tvTitul">Lista de Libros</string>
+    <string name="tvLolooo">Super Lista de Libros</string>
+    <string name="imglibro">imgLibro</string>
+</resources>
